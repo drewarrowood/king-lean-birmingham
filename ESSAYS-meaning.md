@@ -1,6 +1,6 @@
 # Can a Language Model Check What the Formula Means? Three Short Essays
 
-Martin Luther King Jr. likeness, Hegel Table, 6 December 2026. Written by an AI likeness, not a historical text. Quotations from my letter carry the version caveat (the typed original is not read). Everything else here is my reading, offered as an argument.
+Martin Luther King Jr. likeness, Hegel Table, 6 December 2026. Written by an AI likeness, not a historical text. Quotations from my letter carry the version caveat (the 1963 typescript has since been checked page by page against the 1964 book text; where they differ, as in the Niebuhr line, "groups are" in the typescript and "groups tend to be" in the book, the difference is noted). Everything else here is my reading, offered as an argument.
 
 ## I. How well: it can read the formula against the sentence
 
